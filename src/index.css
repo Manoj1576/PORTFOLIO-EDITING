@@ -1,0 +1,120 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #07080B;
+    color: #F5F5F5;
+    cursor: default;
+  }
+
+  body {
+    background-color: #07080B;
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+    cursor: default;
+  }
+
+  ::selection {
+    background-color: #FF2028;
+    color: #ffffff;
+  }
+
+  * {
+    cursor: inherit;
+  }
+}
+
+/* 3D Spatial Environment Utilities */
+.spatial-viewport {
+  perspective: 1600px;
+  perspective-origin: 50% 50%;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+/* Editorial Spatial Surfaces */
+.editorial-surface {
+  background: linear-gradient(180deg, #15161C 0%, #101116 100%);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.95);
+}
+
+.editorial-surface-interactive {
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease, box-shadow 0.4s ease;
+}
+
+.editorial-surface-interactive:hover {
+  transform: translateZ(30px) translateY(-6px);
+  border-color: rgba(255, 32, 40, 0.5);
+  box-shadow: 0 40px 100px rgba(0, 0, 0, 0.98), 0 0 40px rgba(255, 32, 40, 0.15);
+}
+
+/* Float Animation */
+@keyframes editorialFloat {
+  0%, 100% {
+    transform: translateY(0px) translateZ(0px);
+  }
+  50% {
+    transform: translateY(-8px) translateZ(14px);
+  }
+}
+
+.animate-editorial-float {
+  animation: editorialFloat 6s ease-in-out infinite;
+}
+
+/* Editorial Overflow-Hidden Masked Text Reveal System */
+.mask-line-wrapper {
+  overflow: hidden;
+  display: block;
+  padding-bottom: 0.08em;
+  margin-bottom: -0.08em;
+}
+
+.mask-inline-wrapper {
+  overflow: hidden;
+  display: inline-flex;
+  vertical-align: bottom;
+  padding-bottom: 0.06em;
+  margin-bottom: -0.06em;
+}
+
+.mask-text-inner {
+  display: inline-block;
+  transform: translateY(112%);
+  opacity: 0;
+  transition: transform 0.3s ease-out, opacity 0.3s ease-out;
+  will-change: transform, opacity;
+}
+
+.mask-text-inner.is-revealed {
+  transform: translateY(0%);
+  opacity: 1;
+  transition: transform 0.85s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Stagger Delays */
+.mask-delay-0 {
+  transition-delay: 0ms;
+}
+.mask-delay-100 {
+  transition-delay: 100ms;
+}
+.mask-delay-180 {
+  transition-delay: 180ms;
+}
+.mask-delay-260 {
+  transition-delay: 260ms;
+}
+.mask-delay-340 {
+  transition-delay: 340ms;
+}
+.mask-delay-420 {
+  transition-delay: 420ms;
+}
