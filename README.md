@@ -1,4 +1,4 @@
-# Manoj D — Creative Portfolio
+# Manoj D — Creative Portfolio 
 
 A modern personal portfolio website showcasing my work in **Video Editing, Photo Editing, and Photography**.
 
