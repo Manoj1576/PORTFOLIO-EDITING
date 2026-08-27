@@ -4,7 +4,7 @@ A modern personal portfolio website showcasing my work in **Video Editing, Photo
 
 The portfolio is designed with a cinematic, minimal interface to present creative projects, editing workflows, visual transformations, and photography work in an interactive way.
 
-## ✨ Features
+## ✨ Features 
 
 - 🎬 Video Editing Showcase
 - 🎨 Photo Editing Before/After Comparison
